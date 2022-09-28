@@ -103,6 +103,16 @@ Luego, al comprobar la conexión, nos encontramos con:
 
 ![Conectividad 2 PKT](https://github.com/mvntillv/networking-lab2/blob/main/Media/7.3.%20Conectividad%20PKT.png)
 
+8. Para ver la configuración del protocolo STP, se hace el comando "show spanning-tree"
+
+![STP 1](https://github.com/mvntillv/networking-lab2/blob/main/Media/8.1.1.%20STP.png)
+
+![STP 2](https://github.com/mvntillv/networking-lab2/blob/main/Media/8.1.2.%20STP.png)
+
+![STP 3](https://github.com/mvntillv/networking-lab2/blob/main/Media/8.1.3.%20STP%202.png)
+
+![STP 4](https://github.com/mvntillv/networking-lab2/blob/main/Media/8.1.4.%20STP%202.png)
+
 ## **Conclusiones**
 
 ## **Referencias**
