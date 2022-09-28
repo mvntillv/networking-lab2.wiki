@@ -121,6 +121,18 @@ Para ajustar el STP y hacer más eficiente la red, se hace la siguiente configur
 
 ![Telnet](https://github.com/mvntillv/networking-lab2/blob/main/Media/9.%20Telnet.png)
 
+10. Pruebas de conexión:
+
+![SimSameVLAN](https://github.com/mvntillv/networking-lab2/blob/main/Media/10.1.%20Same%20VLAN.png)
+
+![Sim PC SW](https://github.com/mvntillv/networking-lab2/blob/main/Media/10.2.%20PC%20SW.png)
+
+![Sim PC R](https://github.com/mvntillv/networking-lab2/blob/main/Media/10.3.%20PC%20R.png)
+
+![Ping to gateway](https://github.com/mvntillv/networking-lab2/blob/main/Media/10.4.1.%20Ping%20to%20Gateway.png)
+
+![Sim Dif VLAN](https://github.com/mvntillv/networking-lab2/blob/main/Media/10.5.%20Different%20VLAN.png)
+
 ## **Conclusiones**
 
 ## **Referencias**
