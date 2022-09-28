@@ -1,5 +1,10 @@
 ## **Introducción**
 
+Recordar los conceptos relacionados con redes de área local (LAN).
+Construir una LAN en la sala de redes emulado en CISCO Packet Tracer.
+Realizar tareas de configuración básica de dispositivos de red switch LAN y router CISCO.
+Configurar VLAN y el protocolo Spanning Tree (STP, 802.1D) en switches CISCO.
+Simular y analizar el tráfico generado dentro de la LAN al diagnosticar la conectividad entre PCs y estos con su puerta de enlace (gateway). 
 
 ## **Red**
 
@@ -146,3 +151,4 @@ Para ajustar el STP y hacer más eficiente la red, se hace la siguiente configur
 
 ## **Referencias**
 
+[1] Muller, N. J. (2003). LANs to WANs : the complete management guide. documento electrónico. Artech House.
