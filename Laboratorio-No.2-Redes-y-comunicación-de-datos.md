@@ -113,6 +113,14 @@ Luego, al comprobar la conexión, nos encontramos con:
 
 ![STP 4](https://github.com/mvntillv/networking-lab2/blob/main/Media/8.1.4.%20STP%202.png)
 
+Para ajustar el STP y hacer más eficiente la red, se hace la siguiente configuración:
+
+![STP Config](https://github.com/mvntillv/networking-lab2/blob/main/Media/8.2.1.%20Config%20STP.png)
+
+9. Al hacer el comando telnet, obtenemos
+
+![Telnet](https://github.com/mvntillv/networking-lab2/blob/main/Media/9.%20Telnet.png)
+
 ## **Conclusiones**
 
 ## **Referencias**
