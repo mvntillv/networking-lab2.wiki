@@ -93,6 +93,16 @@ Ahora, para asignar las direcciones IP a las VLAN's de cada switch, usamos:
 
 ![ConectividadPKT](https://github.com/mvntillv/networking-lab2/blob/main/Media/6.2.%20Conectividad%20PKT.png)
 
+7. Para solucionar esto, configuramos el router:
+
+![RouterConfig](https://github.com/mvntillv/networking-lab2/blob/main/Media/7.1.1.%20Config%20Router.png)
+
+Luego, al comprobar la conexión, nos encontramos con:
+
+![Conectividad 2](https://github.com/mvntillv/networking-lab2/blob/main/Media/7.2.%20Conectividad.png)
+
+![Conectividad 2 PKT](https://github.com/mvntillv/networking-lab2/blob/main/Media/7.3.%20Conectividad%20PKT.png)
+
 ## **Conclusiones**
 
 ## **Referencias**
