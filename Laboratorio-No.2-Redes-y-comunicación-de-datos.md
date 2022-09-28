@@ -51,17 +51,17 @@ La siguiente tabla sirvió de referencia para configurar cada interfaz de red:
 
 3. Para averiguar si las interfaces de red Ethernet de las computadoras personales están bien configuradas, entramos a la interfaz de línea de comandos de cada computadora, y con el comando "ipconfig", se obtiene la información necesaria para compararla con la tabla de referencia.
 
-ESPACIO PARA FOTO 1
+![IP1](https://github.com/mvntillv/networking-lab2/blob/main/Media/3.1.%20Verificaci%C3%B3nPC1.png)
 
-ESPACIO PARA FOTO 2
+![IP2](https://github.com/mvntillv/networking-lab2/blob/main/Media/3.2.%20Verificaci%C3%B3nPC2.png)
 
-ESPACIO PARA FOTO 3
+![IP3](https://github.com/mvntillv/networking-lab2/blob/main/Media/3.3.%20Verificaci%C3%B3nPC3.png)
 
-ESPACIO PARA FOTO 4
+![IP4](https://github.com/mvntillv/networking-lab2/blob/main/Media/3.4.%20Verificaci%C3%B3nPC4.png)
 
-ESPACIO PARA FOTO 5
+![IP5](https://github.com/mvntillv/networking-lab2/blob/main/Media/3.5.%20Verificaci%C3%B3nPC5.png)
 
-ESPACIO PARA FOTO 6
+![IP6](https://github.com/mvntillv/networking-lab2/blob/main/Media/3.6.%20Verificaci%C3%B3nPC6.png)
 
 4. Se procede con la creación de VLAN's, teniendo en cuenta la tabla de referencia.
 
