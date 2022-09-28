@@ -3,7 +3,10 @@
 
 ## **Red**
 
+![Red](https://github.com/mvntillv/networking-lab2/blob/main/Media/0.%20Red.png)
+
 ### **Tipo de red:**
+
 
 ### **Hardware de red:**
 Esta red simulada está compuesta por tres tipos de elementos de red distintos:
