@@ -77,6 +77,15 @@ Ahora, para asignar las direcciones IP a las VLAN's de cada switch, usamos:
 
 ![ConfigVLANS](https://github.com/mvntillv/networking-lab2/blob/main/Media/4.1.%20Configuracion%20VLANS.png)
 
+5. Para verificar que se han creado las VLAN, se hace el comando
+
+![VLAN99](https://github.com/mvntillv/networking-lab2/blob/main/Media/5.1.%20VLAN%2099.png)
+
+![VLAN10](https://github.com/mvntillv/networking-lab2/blob/main/Media/5.2.%20VLAN%2010.png)
+
+![VLAN15](https://github.com/mvntillv/networking-lab2/blob/main/Media/5.3.%20VLAN%2015.png)
+
+![VLAN30](https://github.com/mvntillv/networking-lab2/blob/main/Media/5.4.%20VLAN%2030.png)
 
 ## **Conclusiones**
 
