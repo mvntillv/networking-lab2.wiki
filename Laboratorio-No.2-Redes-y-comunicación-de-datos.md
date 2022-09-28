@@ -41,6 +41,10 @@ En el caso del router, la configuración fue más mínima, pues posteriormente h
 
 ![Router Init Config](https://github.com/mvntillv/networking-lab2/blob/main/Media/2.2.2.%20Configuracion%20Inicial%20Router.png)
 
+Por último, para la configuración de las NIC de las computadoras personales, entramos a la pestaña Desktop en el PC, para luego ingresar a IP Configuration, donde podremos realizar la configuración de la siguiente manera:
+
+![Config IP](https://github.com/mvntillv/networking-lab2/blob/main/Media/2.3.%20Configuracion%20IP.png)
+
 La siguiente tabla sirvió de referencia para configurar cada interfaz de red:
 
 ![Tabla 1](https://github.com/mvntillv/networking-lab2/blob/main/Media/2.1.%20Tabla.png)
