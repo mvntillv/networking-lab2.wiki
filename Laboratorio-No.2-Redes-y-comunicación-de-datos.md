@@ -27,11 +27,8 @@ Esta red simulada está compuesta por tres tipos de elementos de red distintos:
 
 ## **Proceso de configuración**
 
-1. En primer lugar se recreó la topología lógica de red de la Figura 1 haciendo uso del software Cisco Packet Tracer. Se hizo uso del Switch Cisco Serie 2960, el Router Cisco 2811 y computadoras personales; todos estos elementos fueron expuestos con anterioridad.
+1. En primer lugar se recreó la topología lógica de red haciendo uso del software Cisco Packet Tracer. Se hizo uso de tres Switch Cisco Serie 2960, un Router Cisco 2811 y seis computadoras personales; todos estos elementos fueron expuestos con anterioridad.
 
-ESPACIO PARA FIGURA 1
-
-Este fue el resultado obtenido:
 ![Topologia](https://github.com/mvntillv/networking-lab2/blob/main/Media/1.%20Topolog%C3%ADa.png)
 
 2. Como segundo paso, se realizó la configuración básica de los switches y el router. Además, se asignaron manualmente direcciones IP, máscaras de subred y puertas de acceso a cada interfaz de red Ethernet de las computadoras personales.
