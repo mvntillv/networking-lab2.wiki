@@ -75,9 +75,7 @@ Posterior a esto, se asigna a cada VLAN los puertos de acceso, de la siguiente m
 
 Ahora, para asignar las direcciones IP a las VLAN's de cada switch, usamos:
 
-
-
-
+![ConfigVLANS](https://github.com/mvntillv/networking-lab2/blob/main/Media/4.1.%20Configuracion%20VLANS.png)
 
 
 ## **Conclusiones**
