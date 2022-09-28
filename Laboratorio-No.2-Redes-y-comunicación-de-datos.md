@@ -32,9 +32,12 @@ Esta red simulada está compuesta por tres tipos de elementos de red distintos:
 ![Topologia](https://github.com/mvntillv/networking-lab2/blob/main/Media/1.%20Topolog%C3%ADa.png)
 
 2. Como segundo paso, se realizó la configuración básica de los switches y el router. Además, se asignaron manualmente direcciones IP, máscaras de subred y puertas de acceso a cada interfaz de red Ethernet de las computadoras personales.
-Para la configuración de los dispositivos intermedios, en el caso de los switches se crea una VLAN nativa con su respectiva dirección IP, máscara de subred y puerta de acceso, que actuará posteriormente como enlaces troncales para la comunicación de mismas VLAN's en distintos dispositivos. Ejemplo de código usado:
+Para la configuración de los dispositivos intermedios, se configuró el hostname, las contraseñas de consola, enable y telnet, que fue configurada como "cisco", también un mensaje de inicio. Esta configuración se guardó como configuración de inicio en todos los dispositivos.
+En el caso de los switches, se crea una VLAN nativa con su respectiva dirección IP, máscara de subred y puerta de acceso, que actuará posteriormente como enlaces troncales para la comunicación de mismas VLAN's en distintos dispositivos. El código usado fue:
 
 ![Switch Init Config](https://github.com/mvntillv/networking-lab2/blob/main/Media/2.2.1.%20Configuracion%20Inicial%20Switch.png)
+
+En el caso del router, la configuración fue más mínima, pues posteriormente hay que continuar esta configuración.
 
 ![Router Init Config](https://github.com/mvntillv/networking-lab2/blob/main/Media/2.2.2.%20Configuracion%20Inicial%20Router.png)
 
