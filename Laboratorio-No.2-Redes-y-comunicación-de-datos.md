@@ -12,9 +12,15 @@
 Esta red simulada está compuesta por tres tipos de elementos de red distintos:
 1. Router 2811 with IOS15:
 
+![Router](https://github.com/mvntillv/networking-lab2/blob/main/Media/0.1.%20Router.png)
+
 2. Switch 2960 with IOS15:
 
+![Switch](https://github.com/mvntillv/networking-lab2/blob/main/Media/0.2.%20Switch.png)
+
 3. Computadora personal: Es común que en un hogar haya una computadora de escritorio; las computadoras más recientes pueden incluir tarjetas Wi-Fi para permitir una conexión a internet con transmisión inalámbrica, pero la mayoría de estas usa una conexión por cable para entrar a la internet. Este es el único dispositivo conectado vía cable, los otros dispositivos de la red familiar establecen una conexión inalámbrica. En nuestra red simulada, la computadora personal se conecta al enrutador mediante un cable directo, este es un cable de alambre de cobre de par trenzado para uso en red LAN (Local Area Network).
+
+![PC](https://github.com/mvntillv/networking-lab2/blob/main/Media/0.3.%20PC.png)
 
 ### **Topología**:
 
