@@ -87,6 +87,12 @@ Ahora, para asignar las direcciones IP a las VLAN's de cada switch, usamos:
 
 ![VLAN30](https://github.com/mvntillv/networking-lab2/blob/main/Media/5.4.%20VLAN%2030.png)
 
+6. Cuando intentamos verificar la conectividad, nos encontramos con lo siguiente
+
+![Conectividad](https://github.com/mvntillv/networking-lab2/blob/main/Media/6.1.%20Conectividad.png)
+
+![ConectividadPKT](https://github.com/mvntillv/networking-lab2/blob/main/Media/6.2.%20Conectividad%20PKT.png)
+
 ## **Conclusiones**
 
 ## **Referencias**
