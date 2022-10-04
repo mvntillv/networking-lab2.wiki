@@ -90,54 +90,7 @@ La siguiente tabla sirvió de referencia para configurar cada interfaz de red:
 
 ![Tabla 2](https://github.com/mvntillv/networking-lab2/blob/main/Media/4.1.%20Tabla%20VLAN.png)
 
-Para esto, entramos a la CLI del switch que queremos configurar, e ingresamos los siguientes comandos para crear las VLAN's:
-
-S1#conf t
-S1(config)#vlan 10
-S1(config-vlan)#name Tesoreria
-S1(config-vlan)#vlan 15
-S1(config-vlan)#name Marketing
-S1(config-vlan)#vlan 30
-S1(config-vlan)#name Tecnologia
-S1(config-vlan)#ex
-
-Luego, para asignar los puertos del switch a cada VLAN y configurarlos, se usan los siguientes comandos en la CLI:
-
-S1#conf t
-S1(config)#inter range f0/1-5
-S1(config-if-range)#switchport mode trunk
-S1(config-if-range)#switchport trunk native vlan 99
-S1(config-if-range)#ex
-S1(config)#inter range f0/6-9
-S1(config-if-range)#switchport mode access
-S1(config-if-range)#switchport access vlan 30
-S1(config-if-range)#ex
-S1(config)#inter range f0/10-12
-S1(config-if-range)#switchport mode access
-S1(config-if-range)#switchport access vlan 15
-S1(config-if-range)#ex S1(config)#inter range f0/13-24
-S1(config-if-range)#switchport mode access
-S1(config-if-range)#switchport access vlan 10
-S1(config-if-range)#ex
-
-Por último, para asignar las direcciones IP a las VLAN's de cada switch, usamos:
-
-S1#conf t
-S1(config)#interface vlan 99
-S1(config-if)#ip address 10.7.99.2 255.255.255.0
-S1(config-if)#no shutdown
-S1(config-if)#ex
-S1(config)#interface vlan 10
-S1(config-if)#ip address 10.7.10.2 255.255.255.0
-S1(config-if)#no shutdown
-S1(config-if)#ex
-S1(config)#interface vlan 15
-S1(config-if)#ip address 10.7.15.2 255.255.255.0
-S1(config-if)#no shutdown S1(config-if)#ex
-S1(config)#interface vlan 30
-S1(config-if)#ip address 10.7.30.2 255.255.255.0
-S1(config-if)#no shutdown
-S1(config-if)#ex
+Para esto, entramos a la CLI del switch que queremos configurar, e ingresamos los comandos para crear las VLAN's, luego, para asignar los puertos del switch a cada VLAN y configurarlos, y por último, para asignar las direcciones IP a las VLAN's de cada switch:
 
 ![ConfigVLANS](https://github.com/mvntillv/networking-lab2/blob/main/Media/4.1.%20Configuracion%20VLANS.png)
 
@@ -164,37 +117,6 @@ Este proceso de verificación debe repetirse con todos los switches en donde fue
 Como se puede ver, se ha logrado la conexión y el envío de paquetes entre dispositivos pertenecientes a una misma VLAN, pero al intentar la comunicación con dispositivos de otra VLAN, o con la puerta de acceso, no se recibe una respuesta del otro lado.
 
 7. Para solucionar esto, es necesario continuar con la configuración del router y asignar direcciones IP a las VLAN previamente creadas, para finalizar la configuración de estas y lograr la comunicación entre VLAN's, para esto aplicanos la siguiente configuración:
-
-
-R1#conf t
-
-R1(config)#inter f0/1.99
-R1(config-subif)#encapsulation dot1q 99
-R1(config-subif)#ip address 10.7.99.1 255.255.255.0
-R1(config-subif)#no shutdown
-R1(config-subif)#ex
-
-R1(config)#inter f0/1.10
-R1(config-subif)#encapsulation dot1q 10
-R1(config-subif)#ip address 10.7.10.1 255.255.255.0
-R1(config-subif)#no shutdown
-R1(config-subif)#ex
-
-R1(config)#inter f0/1.15
-R1(config-subif)#encapsulation dot1q 15
-R1(config-subif)#ip address 10.7.15.1 255.255.255.0
-R1(config-subif)#no shutdown
-R1(config-subif)#ex
-
-R1(config)#inter f0/1.30
-R1(config-subif)#encapsulation dot1q 30
-R1(config-subif)#ip address 10.7.30.1 255.255.255.0
-R1(config-subif)#no shutdown
-R1(config-subif)#ex
-
-R1(config)#inter f0/1
-R1(config-if)#no shutdown
-R1(config-if)#ex
 
 ![RouterConfig](https://github.com/mvntillv/networking-lab2/blob/main/Media/7.1.1.%20Config%20Router.png)
 
